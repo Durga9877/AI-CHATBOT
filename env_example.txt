@@ -1,0 +1,15 @@
+# OpenAI API Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Flask Configuration
+SECRET_KEY=your_secret_key_here
+FLASK_ENV=development
+FLASK_DEBUG=True
+
+# Server Configuration
+PORT=5000
+HOST=0.0.0.0
+
+# Optional: Database Configuration (for future enhancements)
+# DATABASE_URL=sqlite:///chatbot.db
+# REDIS_URL=redis://localhost:6379
